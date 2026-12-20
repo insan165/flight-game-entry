@@ -228,7 +228,7 @@ function drawMissionCard(ctx, state, W, H) {
   ctx.fillStyle = '#eafff3';
   ctx.font = `600 ${H * 0.022}px system-ui, sans-serif`;
   const goal = state.phase === 'landing'
-    ? 'Line up with the runway, ease down gently'
+    ? 'Line up, ease down gently'
     : `Fly through ${state.mission.rings} golden rings`;
   ctx.fillText(goal, x + 16, y + H * 0.072);
   // Ring pips.
